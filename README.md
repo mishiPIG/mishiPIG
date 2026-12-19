@@ -1,6 +1,8 @@
+### Yanbo Cao
+
 PhD student in Electrical and Computer Engineering at KAUST (SENTRY Lab, advised by Prof. Charalambos Konstantinou).
 
-I work on compute–power coordination: how GPU data centers schedule jobs and buy electricity under price and forecast uncertainty.
+I work on compute–power coordination: how AI data centers can use electricity at lower cost, at the intersection of power markets and computing.
 
 **Research:** power markets · optimization (MILP, Gurobi, Pyomo) · machine learning and reinforcement learning
 
